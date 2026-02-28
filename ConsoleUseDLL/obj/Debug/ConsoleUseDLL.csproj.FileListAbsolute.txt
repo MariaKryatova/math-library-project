@@ -1,0 +1,11 @@
+C:\Users\Maria\source\repos\MathLibrary\ConsoleUseDLL\bin\Debug\ConsoleUseDLL.exe.config
+C:\Users\Maria\source\repos\MathLibrary\ConsoleUseDLL\bin\Debug\ConsoleUseDLL.exe
+C:\Users\Maria\source\repos\MathLibrary\ConsoleUseDLL\bin\Debug\ConsoleUseDLL.pdb
+C:\Users\Maria\source\repos\MathLibrary\ConsoleUseDLL\bin\Debug\MathLibrary.dll
+C:\Users\Maria\source\repos\MathLibrary\ConsoleUseDLL\bin\Debug\MathLibrary.pdb
+C:\Users\Maria\source\repos\MathLibrary\ConsoleUseDLL\obj\Debug\ConsoleUseDLL.csproj.AssemblyReference.cache
+C:\Users\Maria\source\repos\MathLibrary\ConsoleUseDLL\obj\Debug\ConsoleUseDLL.csproj.CoreCompileInputs.cache
+C:\Users\Maria\source\repos\MathLibrary\ConsoleUseDLL\obj\Debug\ConsoleU.8DA3E365.Up2Date
+C:\Users\Maria\source\repos\MathLibrary\ConsoleUseDLL\obj\Debug\ConsoleUseDLL.exe
+C:\Users\Maria\source\repos\MathLibrary\ConsoleUseDLL\obj\Debug\ConsoleUseDLL.pdb
+C:\Users\Maria\source\repos\MathLibrary\ConsoleUseDLL\obj\Debug\ConsoleUseDLL.exe.config
