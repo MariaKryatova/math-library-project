@@ -73,6 +73,9 @@ namespace ConsoleUseDLL
             }
         }
 
+        /// <summary>
+        /// Вычисляет факториал числа
+        /// </summary>
         static void DemoFactorial()
         {
             Console.WriteLine("ВЫЧИСЛЕНИЕ ФАКТОРИАЛА ");
