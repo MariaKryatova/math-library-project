@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Maria\\Desktop\\MathLibraryProject\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7347B735-EBB6-48D7-A72D-DE8BE61E99AF}|ConsoleUseDLL\\ConsoleUseDLL.csproj|C:\\Users\\Maria\\Desktop\\MathLibraryProject\\consoleusedll\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7347B735-EBB6-48D7-A72D-DE8BE61E99AF}|ConsoleUseDLL\\ConsoleUseDLL.csproj|solutionrelative:consoleusedll\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5CD24809-87FE-40FA-9469-D04D9B3DA19E}|MathLibrary\\MathLibrary.csproj|C:\\Users\\Maria\\Desktop\\MathLibraryProject\\mathlibrary\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CD24809-87FE-40FA-9469-D04D9B3DA19E}|MathLibrary\\MathLibrary.csproj|solutionrelative:mathlibrary\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5CD24809-87FE-40FA-9469-D04D9B3DA19E}|MathLibrary\\MathLibrary.csproj|c:\\users\\maria\\desktop\\mathlibraryproject\\mathlibrary\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5CD24809-87FE-40FA-9469-D04D9B3DA19E}|MathLibrary\\MathLibrary.csproj|solutionrelative:mathlibrary\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7347B735-EBB6-48D7-A72D-DE8BE61E99AF}|ConsoleUseDLL\\ConsoleUseDLL.csproj|c:\\users\\maria\\desktop\\mathlibraryproject\\consoleusedll\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7347B735-EBB6-48D7-A72D-DE8BE61E99AF}|ConsoleUseDLL\\ConsoleUseDLL.csproj|solutionrelative:consoleusedll\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,30 +18,30 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Calculator.cs",
               "DocumentMoniker": "C:\\Users\\Maria\\Desktop\\MathLibraryProject\\MathLibrary\\Calculator.cs",
               "RelativeDocumentMoniker": "MathLibrary\\Calculator.cs",
               "ToolTip": "C:\\Users\\Maria\\Desktop\\MathLibraryProject\\MathLibrary\\Calculator.cs",
               "RelativeToolTip": "MathLibrary\\Calculator.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCAAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-28T09:48:54.997Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Maria\\Desktop\\MathLibraryProject\\ConsoleUseDLL\\Program.cs",
               "RelativeDocumentMoniker": "ConsoleUseDLL\\Program.cs",
               "ToolTip": "C:\\Users\\Maria\\Desktop\\MathLibraryProject\\ConsoleUseDLL\\Program.cs",
               "RelativeToolTip": "ConsoleUseDLL\\Program.cs",
-              "ViewState": "AgIAAJ0AAAAAAAAAAAAkwKwAAABBAAAAAAAAAA==",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAgwFsAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-28T09:47:48.427Z",
               "EditorCaption": ""

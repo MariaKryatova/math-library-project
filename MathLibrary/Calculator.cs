@@ -32,7 +32,10 @@ namespace MathLibrary
                 {
                     throw new OverflowException($"Переполнение при вычислении факториала {n}");
                 }
-                result *= i;
+                checked
+                {
+                    result *= i;
+                }
             }
             return result;
         }
