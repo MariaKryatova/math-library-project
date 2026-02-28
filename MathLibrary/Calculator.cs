@@ -8,6 +8,12 @@ namespace MathLibrary
 
         public static double Power(double number, double power)
         {
+            if (double.IsNaN(number) || double.IsNaN(power))
+                throw new ArgumentException("Входные данные не могут быть NaN");
+
+            if (double.IsInfinity(number) || double.IsInfinity(power))
+                throw new ArgumentException("Входные данные не могут быть бесконечностью");
+
             return Math.Pow(number, power);
         }
 
@@ -17,7 +23,8 @@ namespace MathLibrary
             {
                 throw new ArgumentException("Факториал отрицательного числа не определен");
             }
-
+            if (n > 20)
+                throw new ArgumentException("Факториал больше 20 вызывает переполнение типа long");
             long result = 1;
             for (int i = 2; i <= n; i++)
             {
