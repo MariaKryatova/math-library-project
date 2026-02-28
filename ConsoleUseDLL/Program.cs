@@ -168,6 +168,9 @@ namespace ConsoleUseDLL
             Console.WriteLine($"   5^3 = {Calculator.Power(5, 3)}");
             Console.WriteLine($"   16^0.5 = {Calculator.Power(16, 0.5)}");
             Console.WriteLine();
+            Console.WriteLine("\nДополнительные тесты:");
+            Console.WriteLine($"10! = {Calculator.Factorial(10)}");
+            Console.WriteLine($"3^4 = {Calculator.Power(3, 4)}");
 
             Console.WriteLine("2. Факториал:");
             for (int i = 0; i <= 5; i++)
